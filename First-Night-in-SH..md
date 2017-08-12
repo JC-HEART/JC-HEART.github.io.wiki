@@ -8,4 +8,4 @@
 
 今年我25岁了，前半生的前半生的结束时间，我终于有了自己想生活和工作的城市了。虽然对上海不甚了解，但是这些神秘感，让我更加兴奋；虽然上海活着会很辛苦，以后的生活或许会遇到特别受打击的事儿，但是我的性格和追求，让我不可能安于在小城市安稳地混着日子，这里是最好的选择，是不会让我后悔的选择。There is no lemon that is so sour that you can't make something resembling lemonade.像Jack一样对待生活，面对困难，面对障碍，需要的是找到解决办法，而不是抱怨、堕落还有自怨自艾。
 
-Joyce，Remember 你的笑容和朝气是你的名片。Just Keep it.
+JC，Remember 你的笑容和朝气是你的名片。Just Keep it.
